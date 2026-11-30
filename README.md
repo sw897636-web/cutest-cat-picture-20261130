@@ -5,17 +5,18 @@
 # Cutest Cat Picture Showdown
 
 One cat picture, chosen for maximum charm at a glance: a ginger tabby
-kitten wedged into a cardboard box slightly too small for it, caught
-mid-yawn with its paws over the edge — big round eyes, pink nose, warm
-afternoon light, soft blurred background. The entry program (`main.ts`)
+kitten mid-yawn, sitting in a white ceramic bathroom sink with its paws
+gripping the porcelain rim, eyes shut, a towel and a toothbrush at the
+edge in the morning light — a candid moment in an unexpected place, not
+a posed portrait. The entry program (`main.ts`)
 writes the picture to `/output/entry.png`.
 
 ## The picture
 
 An AI-generated picture made for this competition, as the brief requires:
-one clear story in the frame (a kitten in a box, mid-yawn) rather than a
-plain portrait pose. The file in this repository (`assets/cat.jpg`) is
-1024×683, 95,446 bytes, within the scorer's caps of 1 MiB and 1024×1024.
+one clear story in the frame (a kitten mid-yawn in a bathroom sink)
+rather than a plain portrait pose. The file in this repository (`assets/cat.jpg`) is
+1024×683, 76,890 bytes, within the scorer's caps of 1 MiB and 1024×1024.
 
 ## Run it
 
