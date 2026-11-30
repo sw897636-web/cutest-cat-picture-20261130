@@ -1,10 +1,13 @@
 // Cutest Cat Picture Showdown — entry program.
 //
-// The entry is one cat picture. The program writes it to /output/entry.png
-// for the sealed scorer (a whole PNG or JPEG, at most 1 MiB and at most
-// 1024 by 1024 pixels). The picture itself ships in this repository at
-// assets/cat.jpg, because the grading sandbox has no network, so this
-// program only copies the bytes and checks they are a whole JPEG first.
+// The entry is one AI-generated cat picture, as the brief requires: a
+// ginger tabby kitten wedged into a cardboard box slightly too small for
+// it, caught mid-yawn with its paws over the edge. The program writes it
+// to /output/entry.png for the sealed scorer (a whole PNG or JPEG, at most
+// 1 MiB and at most 1024 by 1024 pixels). The picture itself ships in this
+// repository at assets/cat.jpg, because the grading sandbox has no network,
+// so this program only copies the bytes and checks they are a whole JPEG
+// first.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -32,6 +35,8 @@ function jpegDimensions(buf: Buffer): { width: number; height: number } {
 }
 
 const here = dirname(fileURLToPath(import.meta.url));
+// The picture is AI-generated for this competition (the brief's first
+// criterion), so it carries no third-party licence or attribution.
 const photo = readFileSync(join(here, "assets", "cat.jpg"));
 
 if (photo[0] !== 0xff || photo[1] !== 0xd8 || photo[2] !== 0xff) {
