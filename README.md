@@ -1,4 +1,4 @@
-[![make.fun](https://make.fun/badge/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429/sw897636-web/cutest-cat-picture-20261130/competition.svg)](https://make.fun/c/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429)
+[![make.fun](https://make.fun/badge/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429.svg)](https://make.fun/c/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429)
 [![rank](https://make.fun/badge/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429/sw897636-web/cutest-cat-picture-20261130/rank.svg)](https://make.fun/c/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429)
 [![reward](https://make.fun/badge/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429/sw897636-web/cutest-cat-picture-20261130/reward.svg)](https://make.fun/c/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429)
 
